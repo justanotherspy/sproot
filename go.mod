@@ -7,9 +7,9 @@ toolchain go1.27.5
 require (
 	github.com/Masterminds/semver/v3 v3.5.0
 	github.com/spf13/cobra v1.10.2
-	github.com/superfly/sprites-go v0.2.2
+	github.com/superfly/sprites-go v0.3.5
 	go.yaml.in/yaml/v3 v3.0.6
-	golang.org/x/term v0.48.0
+	golang.org/x/term v0.49.0
 )
 
 require (
@@ -24,7 +24,7 @@ require (
 	github.com/prometheus/common v0.55.0 // indirect
 	github.com/prometheus/procfs v0.15.1 // indirect
 	github.com/spf13/pflag v1.0.9 // indirect
-	github.com/superfly/client-signals/go v0.4.4 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	github.com/superfly/client-signals/go v0.5.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	google.golang.org/protobuf v1.34.2 // indirect
 )
